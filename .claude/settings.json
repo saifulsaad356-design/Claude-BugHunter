@@ -1,7 +1,11 @@
 {
+  "language": "malay",
   "extraKnownMarketplaces": {
     "elementalsouls": {
-      "source": { "source": "github", "repo": "elementalsouls/Claude-BugHunter" }
+      "source": {
+        "source": "github",
+        "repo": "elementalsouls/Claude-BugHunter"
+      }
     }
   },
   "enabledPlugins": {
